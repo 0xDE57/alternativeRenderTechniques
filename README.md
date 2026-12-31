@@ -1,7 +1,6 @@
 # about
 A place to keep track of some games or tools that have interesting or unconventional rendering techniques.
 Explore different geometries and dimensions. 2D, 3D, 4D, non-euclidean, forced perspective, fractals...
-**todo: add more technical breakdown of engines or techniques**
 
 
 ### Anti-Chamber
